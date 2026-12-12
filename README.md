@@ -7,6 +7,16 @@ Mechatronics Engineering @ Fırat University · Robotics R&D at **RAI Lab** (Ela
 
 ---
 
+### 🤝 Engineering services
+I take defined-scope remote projects and technical reviews in:
+- **Robotics & simulation:** ROS 2, Gazebo, Nav2/SLAM, UAV simulation and sensor integration.
+- **Embedded & IoT:** STM32/ESP32 firmware, sensors, LoRa and device communication.
+- **Edge AI & vision:** Jetson, YOLO/TensorRT and OpenCV pipelines.
+- **Mechanical & control:** SolidWorks/Fusion 360 CAD, MATLAB/Simulink and prototype control.
+- **Research support:** robotics methodology, experiment design and technical documentation review.
+
+See [services and project evidence](https://bajhaw.com/services). For a scoped project, contact me through [Fiverr](https://www.fiverr.com/mohammedbajhaw?public_mode=true), [Freelancer](https://www.freelancer.com/u/MohammedBajhaw) or [Upwork](https://www.upwork.com/freelancers/~01d3ed867603be5327).
+
 ### 🔧 What I work on
 - **GPS-denied autonomy** — LiDAR-inertial SLAM (LIO-SAM, RKO-LIO) on UAVs and ground robots
 - **UAV payload integration** — DJI Matrice 350 RTK + Jetson Orin NX, Velodyne VLP-16, RealSense D435i via DJI Payload SDK
